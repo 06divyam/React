@@ -1,0 +1,12 @@
+React
+JS library for creating user interface
+
+
+JSX - javascript Extension Syntax
+It lets us write HTML directly inside JS
+JSX se babel me convet hota hai or babel se javascript me 
+babel ak javascript converter hai
+
+Set up local environment 
+npm create vite@latest
+npm run dev 
